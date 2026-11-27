@@ -1,34 +1,40 @@
 ## Hi, I'm Iridite 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A672EF&center=true&vCenter=true&width=435&lines=Developer;Web3+Enthusiast;Rustacean;Quant+Trader" alt="Typing SVG" />
-</p>
+**AI Agent & Evaluation Systems Engineer · Harness Verification · Local-First Runtime Engineering**
 
-- 🦀 Currently rewriting my mental models in **Rust** while maintaining efficiency with **Python**.
-- 📈 Building quant trading systems with [NautilusTrader](https://nautilustrader.io/docs/nightly).
-- ⛓️ Researching cryptographic primitives and Solana ecosystem.
+I build deterministic verification gates, anti-pollution evaluation harnesses, and reliable tool-calling runtimes across **Python**, **TypeScript**, and **Rust**.
 
-<br/>
+---
 
-### 🛠 Stack & Lang
+### Core Engineering Showcase
 
-<p align="center">
+| Project | Focus | Highlights |
+|---|---|---|
+| [**`iridyne/akribeia`**](https://github.com/iridyne/akribeia) | **Meta-Harness & Eval Rig** | Zero-dependency wire-payload contract gate (`requires_witness` anti-vacuous guard + MCP tool-schema budget gate), privacy-safe trace telemetry (`995` coding sessions / `116,129` tool calls / `19.2B` prompt tokens), and N-of-1 permutation power simulator (`41.6% → 5.6%` false-positive control). |
+| [**`iridyne/aletheia`**](https://github.com/iridyne/aletheia) | **Local-First Agentic Runtime** | Deterministic risk & execution boundary separating model reasoning from gated state transitions, paired with counterfactual audit logging. |
+| [**`iridite/slidev-templates`**](https://github.com/iridite/slidev-templates) | **CI-Verified Registry (`73★`)** | Machine-readable Slidev presentation template registry, schema validation, and reproducible starter builds. |
+| [**`iridite/openclawer`**](https://github.com/iridite/openclawer) | **NAS Agent Deployment (`41★`)** | One-click OpenClaw Gateway deployment for fnOS with Web console, config management, and plugin lifecycle tooling. |
+| [**`iridite/workflow-skills`**](https://github.com/iridite/workflow-skills) | **Agent Operating Patterns** | Composable skill maps, state-sync boundaries, and human-in-the-loop workflow contracts. |
+
+---
+
+### Selected Merged Upstream Contributions
+
+- [**`stablyai/orca#8279`**](https://github.com/stablyai/orca/pull/8279) — Fixed unhandled Promise rejection and renderer heap leak on SSH terminal destroy (`+60/−16`, TypeScript / Electron).
+- [**`jackwener/OpenCLI#391`**](https://github.com/jackwener/OpenCLI/pull/391) — Added authenticated browser-bridge CLI adapters (`+333/−12`, TypeScript).
+- [**`langgenius/dify-plugin-sdks#312`**](https://github.com/langgenius/dify-plugin-sdks/pull/312) & [**`dify-official-plugins#3013`**](https://github.com/langgenius/dify-official-plugins/pull/3013) — Preserved embedding `input_type` parameter pass-through and raised `deepseek-reasoner` `64k` token limit.
+
+---
+
+### Stack & Contact
+
+<p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,python,solidity,md,latex,arch,bash,git,github,vscode,pycharm,notion&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=python,ts,rust,bash,git,github,docker,linux,sqlite,latex&theme=dark" />
   </a>
 </p>
 
-<br/>
-
-### 📡 Handshake
-
-<p align="center">
-<a href="mailto:iridite@foxmail.com"><img src="https://img.shields.io/badge/Email-iridite%40foxmail.com-blue?style=flat-square&logo=gmail"></a>
-<a href="https://x.com/iridite_"><img src="https://img.shields.io/badge/X-@iridite__-black?style=flat-square&logo=x"></a>
-<a href="https://t.me/eubd37"><img src="https://img.shields.io/badge/Telegram-Contact-blue?style=flat-square&logo=telegram"></a>
-<a href="https://iridite.notion.site"><img src="https://img.shields.io/badge/Notion-My%20Wiki-lightgrey?style=flat-square&logo=notion"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=iridite&label=Profile%20views&color=0e75b6&style=flat" alt="iridite" />
-</p>
+- **Portfolio:** [iridite.github.io](https://iridite.github.io/)
+- **Email:** [iridite@foxmail.com](mailto:iridite@foxmail.com)
+- **X:** [@iridite_](https://x.com/iridite_)
+- **Telegram:** [@eubd37](https://t.me/eubd37)

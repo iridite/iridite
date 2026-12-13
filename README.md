@@ -1,40 +1,33 @@
-## Hi, I'm Iridite 👋
+## Yixian Hu (`@iridite`)
 
-**AI Agent & Evaluation Systems Engineer · Harness Verification · Local-First Runtime Engineering**
+**AI Application & Agent Systems Engineer · Evaluation, Tooling & Human–Agent Interaction**
 
-I build deterministic verification gates, anti-pollution evaluation harnesses, and reliable tool-calling runtimes across **Python**, **TypeScript**, and **Rust**.
+Building production LLM/Agent applications (`Python` / `TypeScript` / `Databricks`) and researching how humans and coding agents collaborate reliably over long horizons.
 
 ---
 
-### Core Engineering Showcase
+### Research & Open-Source Projects
 
-| Project | Focus | Highlights |
+| Project | Focus | Summary |
 |---|---|---|
-| [**`iridyne/akribeia`**](https://github.com/iridyne/akribeia) | **Meta-Harness & Eval Rig** | Zero-dependency wire-payload contract gate (`requires_witness` anti-vacuous guard + MCP tool-schema budget gate), privacy-safe trace telemetry (`995` coding sessions / `116,129` tool calls / `19.2B` prompt tokens), and N-of-1 permutation power simulator (`41.6% → 5.6%` false-positive control). |
-| [**`iridyne/aletheia`**](https://github.com/iridyne/aletheia) | **Local-First Agentic Runtime** | Deterministic risk & execution boundary separating model reasoning from gated state transitions, paired with counterfactual audit logging. |
-| [**`iridite/slidev-templates`**](https://github.com/iridite/slidev-templates) | **CI-Verified Registry (`73★`)** | Machine-readable Slidev presentation template registry, schema validation, and reproducible starter builds. |
-| [**`iridite/openclawer`**](https://github.com/iridite/openclawer) | **NAS Agent Deployment (`41★`)** | One-click OpenClaw Gateway deployment for fnOS with Web console, config management, and plugin lifecycle tooling. |
-| [**`iridite/workflow-skills`**](https://github.com/iridite/workflow-skills) | **Agent Operating Patterns** | Composable skill maps, state-sync boundaries, and human-in-the-loop workflow contracts. |
+| [**`iridyne/replica`**](https://github.com/iridyne/replica) | **Personal Voice Modeling for Coding Agents** | Extracts personal writing habits across punctuation/sentence rhythm, clause structure, and word-frequency log-odds from past emails, notes, and chats; learns tacit preferences from human edit diffs and checks outbound drafts via Claude Code `PostToolUse` hooks (tested against `55` pre-2022 human open-source docs in CI with `0` false alarms). |
+| [**`iridyne/akribeia`**](https://github.com/iridyne/akribeia) | **Longitudinal Human–Agent Study & Proposals** | Empirical trace & request-payload study across `1,104` real coding and research sessions (`24.58B` input tokens) with an `8`-entry public falsification ledger (`F-001`–`F-008`), preregistering `4` falsifiable architectural proposals (typed in-flight append vs. rollback halt channels, comprehension-preserving handoff contracts, prompt-vs-schema leverage crossover, and `20`-session rule trial retirement). |
+| [**`iridite/slidev-templates`**](https://github.com/iridite/slidev-templates) | **Bilingual Slidev Registry & CLI (`70+★`)** | Schema-validated Slidev presentation template registry, starter CLI, and automated preview builds. |
+| [**`iridite/openclawer`**](https://github.com/iridite/openclawer) | **OpenClaw NAS Deployment UI (`40+★`)** | Web deployment console, `ETag` optimistic-locking config management, and plugin lifecycle tooling. |
 
 ---
 
-### Selected Merged Upstream Contributions
+### Selected Merged Upstream PRs
 
-- [**`stablyai/orca#8279`**](https://github.com/stablyai/orca/pull/8279) — Fixed unhandled Promise rejection and renderer heap leak on SSH terminal destroy (`+60/−16`, TypeScript / Electron).
-- [**`jackwener/OpenCLI#391`**](https://github.com/jackwener/OpenCLI/pull/391) — Added authenticated browser-bridge CLI adapters (`+333/−12`, TypeScript).
-- [**`langgenius/dify-plugin-sdks#312`**](https://github.com/langgenius/dify-plugin-sdks/pull/312) & [**`dify-official-plugins#3013`**](https://github.com/langgenius/dify-official-plugins/pull/3013) — Preserved embedding `input_type` parameter pass-through and raised `deepseek-reasoner` `64k` token limit.
+- [**`stablyai/orca#8279`**](https://github.com/stablyai/orca/pull/8279) (`175k+★`) — Fixed unhandled Promise rejection and renderer heap leak on SSH terminal teardown (`+60/−16`, TypeScript / Electron).
+- [**`jackwener/OpenCLI#391`**](https://github.com/jackwener/OpenCLI/pull/391) (`30k+★`) — Added browser-auth adapter and 3 Xueqiu/Danjuan CLI commands for coding agents (`+333/−12`, TypeScript).
+- [**`confident-ai/deepeval#3801`**](https://github.com/confident-ai/deepeval/pull/3801) (`20k+★`) — Fixed synchronous blocking call inside async MCP evaluations and stale success reason rendering (`+146/−5`, Python).
+- [**`langgenius/dify-plugin-sdks#312`**](https://github.com/langgenius/dify-plugin-sdks/pull/312) & [**`dify-official-plugins#3013`**](https://github.com/langgenius/dify-official-plugins/pull/3013) — Fixed embedding `input_type` passthrough loss and raised `deepseek-reasoner` `64k` token cap.
 
 ---
 
-### Stack & Contact
+### Contact
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,rust,bash,git,github,docker,linux,sqlite,latex&theme=dark" />
-  </a>
-</p>
-
-- **Portfolio:** [iridite.github.io](https://iridite.github.io/)
 - **Email:** [iridite@foxmail.com](mailto:iridite@foxmail.com)
-- **X:** [@iridite_](https://x.com/iridite_)
-- **Telegram:** [@eubd37](https://t.me/eubd37)
+- **Research Org:** [@iridyne](https://github.com/iridyne)
+- **Site:** [iridite.github.io](https://iridite.github.io/)

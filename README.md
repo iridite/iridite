@@ -10,10 +10,10 @@ Building production LLM/Agent systems (`Python` / `TypeScript` / `Databricks`) w
 
 | Project | Focus | Summary |
 |---|---|---|
-| [**`iridyne/replica`**](https://github.com/iridyne/replica) | **Personal Voice Modeling & Draft Gate** | Extracts personal writing habits across punctuation/sentence rhythm, clause structure, and word-frequency log-odds from past emails, notes, and transcripts; infers tacit preferences from human edit diffs and checks outbound drafts via Claude Code `PostToolUse` hooks (`0` false alarms on `55` pre-2022 human open-source docs in CI). |
+| [**`iridyne/replica`**](https://github.com/iridyne/replica) | **Personal Voice & Identity Replica** | Compiles past emails, notes, and chat logs into a personal voice and identity profile with medium-tier trust and scene isolation so coding agents draft in your register without leaking private context or dropping numbers/links (`0/24` false alarms on pre-2022 open-source prose in CI). |
 | [**`iridyne/akribeia`**](https://github.com/iridyne/akribeia) | **Longitudinal Human–Agent Study & Proposals** | Empirical trace study across `1,104` real coding-agent sessions (`24.58B` input tokens): showed `60%` of mid-run interrupts append context rather than report errors and naive before/after harness checks hit `41.6%` false positives under task autocorrelation (cut to `5.6%` via randomized alternating paired permutation tests). |
 | [**`iridite/slidev-templates`**](https://github.com/iridite/slidev-templates) | **Bilingual Slidev Registry & CLI (`70+★`)** | Schema-validated Slidev presentation template registry, starter CLI, and automated bilingual CI builds. |
-| [**`iridite/openclawer`**](https://github.com/iridite/openclawer) | **OpenClaw NAS Deployment UI (`40+★`)** | Web deployment console, `ETag` optimistic-locking config management, and plugin lifecycle tooling. |
+| [**`iridite/openclawer`**](https://github.com/iridite/openclawer) | **OpenClaw NAS Deployment Console (`40+★`, `160+` FPK downloads)** | Zero-framework Node.js control plane for fnOS: token-injected reverse proxy, gateway lifecycle & config migration, LAN/API-key boundaries, and path-bounded backup/upgrade hooks. |
 
 ---
 
